@@ -1,0 +1,225 @@
+```css
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff8f0;
+    color: #35434a;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #087e75, #20a39e);
+    color: white;
+    padding: 23px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+header h2 {
+    color: white;
+    margin: 0;
+    font-size: 23px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    background: #f28c78;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+header a:hover {
+    background: #e76f51;
+}
+
+header span {
+    margin-right: 10px;
+}
+
+/* Main Container */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+/* Login and Registration */
+.container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.container .card {
+    width: 420px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(8, 126, 117, 0.10);
+    border-top: 5px solid #20a39e;
+}
+
+.card h2 {
+    color: #087e75;
+    margin-bottom: 22px;
+    font-size: 21px;
+    border-bottom: 2px solid #fce1d9;
+    padding-bottom: 12px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #35434a;
+}
+
+/* Input Fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 10px 0 18px;
+    border: 1px solid #d9e5df;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fffdf9;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #20a39e;
+    box-shadow: 0 0 0 3px rgba(32, 163, 158, 0.12);
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background: #f28c78;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e76f51;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(231, 111, 81, 0.2);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #087e75;
+    color: white;
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f0e5dc;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #fff5eb;
+}
+
+tr:hover {
+    background: #e9f7f4;
+}
+
+/* Dropdown in Admin Table */
+td select {
+    min-width: 110px;
+    padding: 8px;
+    margin: 0 0 5px;
+}
+
+/* Messages */
+.message {
+    background: #e5f5ed;
+    color: #087e75;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    border-left: 4px solid #20a39e;
+}
+
+#response {
+    margin-top: 15px;
+    color: #087e75;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .container .card {
+        width: 100%;
+    }
+
+    .card {
+        padding: 20px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
+```
